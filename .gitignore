@@ -316,3 +316,10 @@ obj/
 
 .idea
 secrets.properties
+# Local environment and editors
+.env
+.env.*
+!.env.example
+.DS_Store
+Thumbs.db
+.vscode/
